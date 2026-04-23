@@ -1,0 +1,34 @@
+{
+  "normalize": {
+    "B Plate": "Bruin Plate",
+    "De Neve Dining": "De Neve",
+    "Bruin Cafe": "Bruin Café",
+    "Epicuria": "Epicuria at Covel"
+  },
+  "openDays": {},
+  "options": [
+    { "value": "Bruin Café", "label": "Bruin Café" },
+    { "value": "Bruin Plate", "label": "Bruin Plate" },
+    { "value": "Café 1919", "label": "Café 1919" },
+    { "value": "De Neve", "label": "De Neve" },
+    { "value": "Epicuria at Ackerman", "label": "Epicuria at Ackerman" },
+    { "value": "Epicuria at Covel", "label": "Epicuria at Covel" },
+    { "value": "Feast at Rieber", "label": "Feast at Rieber" },
+    { "value": "Rendezvous", "label": "Rendezvous" },
+    { "value": "The Drey", "label": "The Drey" },
+    { "value": "The Study at Hedrick", "label": "The Study at Hedrick" }
+  ],
+  "hours": {
+    "Bruin Café": { "breakfast": ["07:00", "09:59"], "lunch": ["11:00", "15:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "Bruin Plate": { "breakfast": ["07:00", "08:59"], "lunch": ["11:00", "13:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "Café 1919": { "breakfast": null, "lunch": ["11:00", "15:59"], "dinner": ["17:00", "20:59"], "latenight": ["21:00", "21:59"] },
+    "De Neve": { "breakfast": ["07:00", "09:59"], "lunch": ["11:00", "13:59"], "dinner": ["17:00", "20:59"], "latenight": ["22:00", "23:59"] },
+    "Epicuria at Ackerman": { "breakfast": null, "lunch": ["11:00", "15:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "Epicuria at Covel": { "breakfast": null, "lunch": ["11:00", "14:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "Feast at Rieber": { "breakfast": null, "lunch": ["11:00", "13:59"], "dinner": ["17:00", "20:59"], "latenight": ["21:00", "22:59"] },
+    "Rendezvous": { "breakfast": null, "lunch": ["11:00", "14:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "The Drey": { "breakfast": null, "lunch": ["11:00", "14:59"], "dinner": ["17:00", "20:59"], "latenight": null },
+    "The Study at Hedrick": { "breakfast": ["07:00", "09:59"], "lunch": ["11:00", "14:59"], "dinner": ["17:00", "20:59"], "latenight": ["21:00", "23:59"] }
+  }
+}
+

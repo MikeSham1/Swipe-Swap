@@ -1,0 +1,14 @@
+
+# ignore deps, Python cache, and sqlite temp files
+.pip_tmp/
+server/node_modules/
+client/node_modules/
+server/*.db-shm
+server/*.db-wal
+
+# Vite build cache
+client/.vite/
+
+# SQLite database and backups
+server/*.db
+server/*.db.bak-*

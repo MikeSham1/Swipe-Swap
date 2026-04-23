@@ -1,0 +1,9 @@
+{
+  "name": "ucla-swipe-swap-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "bruin-swipe": "bash ./run-bruin-swipe.sh"
+  }
+}
+
